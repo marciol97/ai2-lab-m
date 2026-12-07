@@ -1,18 +1,2 @@
-body {
-  background: url("https://placehold.co/100x100/FFFFFF/EFEFEF/png?text=41426");
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-html, body {
-  height: 100%;
-  font-family: Calibri, serif;
-}
-app-root {
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-}
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

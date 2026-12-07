@@ -1,15 +1,11 @@
-header {
-  background-color: #2b3a8c;
-  color: white;
-  padding: 20px 30px;
+:host {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
 }
 
-header h1 {
-  font-size: 32px;
-  font-weight: bold;
+.spacer {
+  flex: 1 1 auto;
 }
 
 .router-outlet {
@@ -18,23 +14,10 @@ header h1 {
 }
 
 footer {
-  background-color: #0e8748;
-  color: white;
   padding: 15px 30px;
   margin-top: auto;
 }
 
-header nav {
-  display: flex;
-  gap: 20px;
-}
-
-header nav a {
-  color: white;
+mat-toolbar a {
   text-decoration: none;
-  font-size: 18px;
-}
-
-header nav a.active {
-  text-decoration: underline;
 }

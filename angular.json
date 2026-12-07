@@ -25,6 +25,7 @@
               }
             ],
             "styles": [
+s              "src/custom-theme.scss",
               "src/styles.css"
             ]
           },

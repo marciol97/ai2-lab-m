@@ -17,9 +17,30 @@
     {
       "title": "Nowe Zadanie",
       "deadline": "2026-12-14",
-      "completed": false,
-      "archived": false,
+      "completed": true,
+      "archived": true,
       "id": "wMmUZWrn0n0"
+    },
+    {
+      "title": "Nowy Task",
+      "deadline": "2026-12-09",
+      "completed": true,
+      "archived": true,
+      "id": "KPMhZCQMskM"
+    },
+    {
+      "title": "Drugie zadanie ",
+      "deadline": "2026-12-24",
+      "completed": true,
+      "archived": false,
+      "id": "YJfp_assQgM"
+    },
+    {
+      "title": "Zadanie numer 3",
+      "deadline": "2026-12-03",
+      "completed": true,
+      "archived": true,
+      "id": "b0mp0TdFy-c"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
